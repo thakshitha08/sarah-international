@@ -194,6 +194,8 @@ body.page-services .page-header{--page-bg:url('../images/06_Heavy_Equipment_Manu
 
 /* CONTACT */
 .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px}
+.contact-grid.contact-grid-single{grid-template-columns:1fr;max-width:640px}
+#contact-details{scroll-margin-top:24px}
 .contact-info h2,.contact-form h2{font-size:2rem}
 .contact-info dl{margin:25px 0}.contact-info dt{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--navy-3);margin-top:17px}.contact-info dd{margin:3px 0;color:var(--muted);font-size:.88rem}
 .contact-form{background:#fff;border:1px solid var(--line);padding:28px;border-radius:7px;box-shadow:0 10px 30px rgba(7,28,45,.06)}
