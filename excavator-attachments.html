@@ -6,7 +6,42 @@
 <title>Excavator Attachments | Sarah International</title>
 <meta name="description" content="Quick couplers, grabs, grapples, buckets, and custom excavator attachments engineered for construction, mining, demolition, and infrastructure projects.">
 <link rel="icon" href="images/favicon.png" type="image/png">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=9">
+<style>
+/* EXCAVATOR ATTACHMENTS PAGE: same fixed-image + single-tint treatment */
+.platform-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.platform-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-top:3px solid var(--gold);border-radius:8px;padding:30px 32px 24px}
+.platform-card h3{font-family:var(--display);font-size:1.7rem;color:#fff;line-height:1.15;margin:7px 0 13px}
+.platform-card .cap{font-size:.78rem}
+@media (max-width:860px){.platform-grid{grid-template-columns:1fr}}
+body.page-excavator{background:#08213a}
+body.page-excavator::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,22,38,.9) 0%,rgba(6,31,53,.8) 55%,rgba(6,31,53,.76) 100%),url('images/08_Excavator_Attachments_and_Buckets.jpg') center/cover no-repeat}
+body.page-excavator .page-header,body.page-excavator .section,body.page-excavator .section-alt,body.page-excavator .section-dark,body.page-excavator .cta-banner{background:transparent;color:#fff}
+body.page-excavator .page-header:before,body.page-excavator .page-header:after,body.page-excavator .cta-banner:before{display:none}
+body.page-excavator .section,body.page-excavator .cta-banner{border-top:1px solid rgba(255,255,255,.08)}
+body.page-excavator .site-footer{background:rgba(3,16,28,.9)}
+body.page-excavator .page-header .lede{color:#fff;font-weight:500;font-size:1.05rem}
+body.page-excavator .section h2,body.page-excavator .section-alt h2,body.page-excavator .cta-banner h2{color:#fff}
+body.page-excavator .kicker,body.page-excavator .platform-card .cap,body.page-excavator .section-dark .kicker{color:var(--gold);font-weight:600}
+body.page-excavator p,body.page-excavator .section-head>p{color:#dbe6ee;font-weight:500}
+body.page-excavator .section-head>p{font-size:1rem}
+body.page-excavator .section>.container>p,body.page-excavator .section-alt>.container>p{font-size:1.02rem;line-height:1.7}
+body.page-excavator .form-note{font-size:.88rem;color:#c3d2dd}
+body.page-excavator .cta-banner p{font-size:.92rem;font-weight:500;color:#fff}
+body.page-excavator .spec-list li{font-size:.95rem;font-weight:500;color:#fff;border-bottom-color:rgba(255,255,255,.16)}
+body.page-excavator .bullet-block,body.page-excavator .section-dark .bullet-block,body.page-excavator .section-alt .bullet-block{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+body.page-excavator .bullet-block h4{font-size:1rem;color:#fff}
+body.page-excavator .bullet-block ul{font-size:.92rem;font-weight:500;color:#e3ebf1}
+body.page-excavator .text-muted,body.page-excavator .row-copy p.text-muted{color:#dbe6ee}
+body.page-excavator .platform-card p{font-size:.95rem;line-height:1.65;margin:0 0 6px}
+body.page-excavator .platform-card .spec-list{margin-top:12px}
+body.page-excavator .platform-card p.text-muted{margin-top:14px;font-size:.88rem}
+body.page-excavator .platform-card strong{color:var(--gold)}
+body.page-excavator .tag-row{list-style:none;padding:0;margin:0}
+body.page-excavator .tag-row li{list-style:none}
+body.page-excavator .tag-row li{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.18);color:#fff;font-size:.92rem}
+body.page-excavator .section-alt .tag-row li,body.page-excavator .section-dark .tag-row li{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.18);color:#fff}
+</style>
 </head>
 <body class="page-excavator">
 
@@ -48,9 +83,8 @@
 
   <section class="section">
     <div class="container">
-
-      <div class="feature-row">
-        <div class="row-copy">
+      <div class="platform-grid">
+        <article class="platform-card">
           <span class="cap">Fast &middot; Safe &middot; Reliable</span>
           <h3>Quick Couplers</h3>
           <p>Our quick couplers are engineered to help operators switch attachments quickly and safely, reducing downtime and improving jobsite productivity. Built with high-strength steel and precision-machined locking systems, they ensure a secure fit and long service life.</p>
@@ -62,14 +96,8 @@
             <li>Designed for fast, safe attachment changes</li>
           </ul>
           <p class="text-muted"><strong>Best for:</strong> contractors who need rapid transitions between buckets, breakers, rippers, and other attachments.</p>
-        </div>
-      </div>
-
-      <div class="feature-row reverse">
-        <div class="row-media">
-          <img src="images/08_Excavator_Attachments_and_Buckets.jpg" alt="Orange demolition grapple attachment">
-        </div>
-        <div class="row-copy">
+        </article>
+        <article class="platform-card">
           <span class="cap">Precision Handling for Tough Materials</span>
           <h3>Grabs &amp; Grapples</h3>
           <p>Our grabs and grapples are designed for maximum grip strength, stability, and control. Whether handling scrap, demolition debris, timber, or bulk materials, these attachments deliver consistent performance in demanding environments.</p>
@@ -80,14 +108,8 @@
             <li>Multi-purpose hydraulic grabs</li>
           </ul>
           <p class="text-muted"><strong>Advantages:</strong> high-strength tines and wear-resistant edges, smooth hydraulic operation, excellent rotation and control, built for continuous heavy-duty use.</p>
-        </div>
-      </div>
-
-      <div class="feature-row">
-        <div class="row-media">
-          <img src="images/08_Excavator_Attachments_and_Buckets.jpg" alt="Heavy-duty excavator buckets on a factory floor">
-        </div>
-        <div class="row-copy">
+        </article>
+        <article class="platform-card">
           <span class="cap">Built to Dig Deeper and Last Longer</span>
           <h3>Buckets</h3>
           <p>Our buckets are fabricated using abrasion-resistant steel, reinforced side plates, and precision welding to withstand extreme conditions. Each bucket is engineered for optimal digging force, breakout power, and material flow.</p>
@@ -98,14 +120,8 @@
             <li>Tilt buckets &mdash; ideal for grading and shaping</li>
           </ul>
           <p class="text-muted"><strong>Performance benefits:</strong> optimized digging geometry, high breakout force, extended wear life, smooth material flow.</p>
-        </div>
-      </div>
-
-      <div class="feature-row reverse">
-        <div class="row-media">
-          <img src="images/05_Welding_and_Dimensional_Inspection.jpg" alt="Fabrication of a custom excavator attachment">
-        </div>
-        <div class="row-copy">
+        </article>
+        <article class="platform-card">
           <span class="cap">Engineered Solutions for Specialized Jobs</span>
           <h3>Custom Attachments</h3>
           <p>We design and manufacture custom attachments tailored to your operational needs. From unique bucket profiles to specialized grabs and couplers, our engineering team ensures perfect fitment and performance.</p>
@@ -115,7 +131,7 @@
             <li>Special-purpose jaws and tines</li>
             <li>Heavy-duty hinge and pin systems</li>
           </ul>
-        </div>
+        </article>
       </div>
 
     </div>
