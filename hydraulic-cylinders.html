@@ -6,36 +6,38 @@
 <title>Hydraulic Cylinders | Sarah International</title>
 <meta name="description" content="Tie-rod, welded, telescopic, and custom hydraulic cylinders engineered for construction, agriculture, mining, manufacturing, and material handling.">
 <link rel="icon" href="images/favicon.png" type="image/png">
-<link rel="stylesheet" href="css/styles.css?v=5">
-<style>
-/* HYDRAULIC CYLINDERS PAGE: product-range image as full-page backdrop, dark blue tint throughout */
-body.page-hydraulic{background:#0a2236}
-body.page-hydraulic::before{content:'';position:fixed;inset:0;z-index:-1;background:url('images/01_Hydraulic_Cylinders_Product_Range.jpg') center/cover no-repeat}
-body.page-hydraulic .page-header{background:transparent}
-body.page-hydraulic .page-header:before{display:none}
-body.page-hydraulic .page-header:after{background:linear-gradient(90deg,rgba(3,20,35,.9) 0%,rgba(4,24,41,.76) 55%,rgba(4,24,41,.58) 100%),linear-gradient(0deg,rgba(4,20,34,.55),transparent 70%)}
+<link rel="stylesheet" href="css/styles.css?v=7">
+<style>/* HYDRAULIC CYLINDERS PAGE: one fixed image + ONE tint for the whole page (hero and sections match) */
+body.page-hydraulic{background:#08213a}
+body.page-hydraulic::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,22,38,.92) 0%,rgba(6,31,53,.86) 55%,rgba(6,31,53,.82) 100%),url('images/01_Hydraulic_Cylinders_Product_Range.jpg') center/cover no-repeat}
+body.page-hydraulic .page-header,body.page-hydraulic .section,body.page-hydraulic .section-alt,body.page-hydraulic .section-dark,body.page-hydraulic .cta-banner{background:transparent;color:#fff}
+body.page-hydraulic .page-header:before,body.page-hydraulic .page-header:after,body.page-hydraulic .cta-banner:before{display:none}
+body.page-hydraulic .section,body.page-hydraulic .cta-banner{border-top:1px solid rgba(255,255,255,.08)}
+body.page-hydraulic .site-footer{background:rgba(3,16,28,.9)}
 body.page-hydraulic .page-header .lede{color:#fff;font-weight:500;font-size:1.05rem}
-/* every section: thick dark blue transparent layer */
-body.page-hydraulic .section,body.page-hydraulic .section-alt,body.page-hydraulic .section-dark{background:rgba(5,24,41,.8);color:#fff}
-body.page-hydraulic .section-alt{background:rgba(8,32,54,.8)}
-body.page-hydraulic .section h2,body.page-hydraulic .section-alt h2{color:#fff}
+body.page-hydraulic .section h2,body.page-hydraulic .section-alt h2,body.page-hydraulic .cta-banner h2{color:#fff}
 body.page-hydraulic .kicker,body.page-hydraulic .platform-card .cap,body.page-hydraulic .section-dark .kicker{color:var(--gold);font-weight:600}
 body.page-hydraulic p,body.page-hydraulic .section-head>p{color:#dbe6ee;font-weight:500}
 body.page-hydraulic .section-head>p{font-size:1rem}
 body.page-hydraulic .section>.container>p,body.page-hydraulic .section-alt>.container>p{font-size:1.02rem;line-height:1.7}
 body.page-hydraulic .form-note{font-size:.88rem;color:#c3d2dd}
-/* cards */
+body.page-hydraulic .cta-banner p{font-size:.92rem;font-weight:500;color:#fff}
 .platform-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.platform-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-top:3px solid var(--gold);border-radius:8px;padding:30px 32px 24px;box-shadow:0 12px 32px rgba(0,0,0,.25)}
+.platform-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-top:3px solid var(--gold);border-radius:8px;padding:30px 32px 24px}
 .platform-card h3{font-family:var(--display);font-size:1.7rem;color:#fff;line-height:1.15;margin:7px 0 13px}
 .platform-card .cap{font-size:.78rem}
 body.page-hydraulic .spec-list li{font-size:.95rem;font-weight:500;color:#fff;border-bottom-color:rgba(255,255,255,.16)}
-body.page-hydraulic .bullet-block,body.page-hydraulic .section-dark .bullet-block,body.page-hydraulic .section-alt .bullet-block{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16)}
+body.page-hydraulic .bullet-block,body.page-hydraulic .section-dark .bullet-block,body.page-hydraulic .section-alt .bullet-block{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
 body.page-hydraulic .bullet-block h4{font-size:1rem;color:#fff}
 body.page-hydraulic .bullet-block ul{font-size:.92rem;font-weight:500;color:#e3ebf1}
-body.page-hydraulic .cta-banner:before{background:rgba(5,24,41,.85)}
-body.page-hydraulic .cta-banner p{font-size:.92rem;font-weight:500}
 @media (max-width:860px){.platform-grid{grid-template-columns:1fr}}
+.platform-wide{grid-column:1/-1;padding:32px 36px 34px}
+.platform-wide h3{margin-top:0}
+.platform-wide p{max-width:820px;margin:0;font-size:1.02rem;line-height:1.7}
+.part-list{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.part-list li{padding:15px 18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-left:3px solid var(--gold);border-radius:6px;color:#fff;font-weight:600;font-size:.98rem}
+@media (max-width:860px){.part-list{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.part-list{grid-template-columns:1fr}.platform-wide{padding:26px 22px}}
 </style>
 </head>
 <body class="page-hydraulic">
@@ -132,6 +134,16 @@ body.page-hydraulic .cta-banner p{font-size:.92rem;font-weight:500}
             <li>Engineered for maximum efficiency and durability</li>
             <li>Built around your bore, stroke, and mounting specification</li>
             <li>Application engineering support from concept to production</li>
+          </ul>
+        </article>
+        <article class="platform-card platform-wide">
+          <h3>Container Handling Vehicle</h3>
+          <p>High-performance hydraulic cylinders designed for demanding container-handling operations. Precision-engineered for exceptional durability, smooth operation, and dependable performance.</p>
+          <ul class="part-list">
+            <li>Upper Arm</li>
+            <li>Middle Arm</li>
+            <li>Stabilizer</li>
+            <li>Sliding Cylinders</li>
           </ul>
         </article>
       </div>
