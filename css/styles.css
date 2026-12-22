@@ -489,7 +489,7 @@ body.page-drilling .btn-outline-dark:hover{background:#fff;color:var(--navy)}
 
 /* CASING PIPES PAGE: same fixed-image + single-tint treatment */
 body.page-casing{background:#08213a}
-body.page-casing::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,22,38,.92) 0%,rgba(6,31,53,.86) 55%,rgba(6,31,53,.82) 100%),url('../images/casing/casing-threaded-ends.jpg') center/cover no-repeat}
+body.page-casing::before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,22,38,.92) 0%,rgba(6,31,53,.86) 55%,rgba(6,31,53,.82) 100%),url('../images/casing-threaded-ends.jpg') center/cover no-repeat}
 body.page-casing .page-header,body.page-casing .section,body.page-casing .section-alt,body.page-casing .section-dark,body.page-casing .cta-banner{background:transparent;color:#fff}
 body.page-casing .page-header:before,body.page-casing .page-header:after,body.page-casing .cta-banner:before{display:none}
 body.page-casing .section,body.page-casing .cta-banner{border-top:1px solid rgba(255,255,255,.08)}
