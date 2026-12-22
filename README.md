@@ -56,7 +56,7 @@ to its `main` branch.
 
 - **Contact details**: phone, email, and address are placeholders in the
   header/footer of every page and on `contact.html`. Search for
-  `+1 (555) 010-2938`, `info@sarahinternational.com`, and
+  `+1 (555) 010-2938`, `sales@siafz.com`, and
   `Your Company Address` and replace them.
 - **Contact form**: `contact.html` posts to a placeholder Formspree
   endpoint (`https://formspree.io/f/your-form-id`). Static sites like
