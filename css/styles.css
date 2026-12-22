@@ -320,6 +320,7 @@ a.chip:hover{border-color:var(--gold-2);background:#fff8e6;color:var(--navy);tra
   .site-header .container{min-height:76px}.nav-toggle{display:flex}
   .main-nav{display:none;position:absolute;top:76px;left:0;width:100%;padding:10px 18px 20px;background:rgba(5,22,37,.985);border-top:1px solid rgba(255,255,255,.1);box-shadow:0 20px 35px rgba(0,0,0,.24);max-height:calc(100vh - 76px);overflow-y:auto}
   .main-nav.is-open{display:block}
+  .main-nav{background:#051625}
   .main-nav>ul{display:flex;flex-direction:column;align-items:stretch;gap:3px}
   .main-nav>ul>li>a,.products-link{width:100%;justify-content:space-between;padding:13px 12px;font-size:.86rem}
   .main-nav>ul>li>a[aria-current="page"]::after{display:none}
@@ -328,6 +329,8 @@ a.chip:hover{border-color:var(--gold-2);background:#fff8e6;color:var(--navy);tra
   .has-dropdown.open .products-dropdown{display:block}
   .has-dropdown:hover .products-dropdown{display:none}
   .has-dropdown.open:hover .products-dropdown{display:block}
+  /* mobile: keep the dropdown in the flow, full width (beats the desktop translate(-50%) rules) */
+  .main-nav .has-dropdown .products-dropdown,.main-nav .has-dropdown:hover .products-dropdown,.main-nav .has-dropdown:focus-within .products-dropdown,.main-nav .has-dropdown.open .products-dropdown,.main-nav .has-dropdown.open:hover .products-dropdown{position:static;left:auto;top:auto;width:100%;transform:none}
   .products-dropdown a{padding:12px 14px;font-size:.82rem;border-bottom:1px solid rgba(255,255,255,.07)}
   .products-dropdown a:last-child{border-bottom:0}
   .nav-contact{justify-content:center!important;margin-top:7px!important}
